@@ -13,7 +13,7 @@ export class MyContact extends React.Component {
             sending: false,
             sended: false
         }
-        emailjs.init('user_K0hipQPhR2obKAjUxVFj3');
+        emailjs.init("FlrOirr3GEZfHQlPb")
         this.onContactFormChange = this.onContactFormChange.bind(this)
         this.sendEmail = this.sendEmail.bind(this)
     }
@@ -34,7 +34,7 @@ export class MyContact extends React.Component {
         this.setState({
             sending: true
         })
-        emailjs.send("mailgun", 'template_contact_me', template_params)
+        emailjs.send('service_cpcxrys', 'template_r0428g8', template_params)
             .then(function (response) {
                 console.log('SUCCESS!', response.status, response.text);
                 component.setState({

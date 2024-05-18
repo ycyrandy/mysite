@@ -34,8 +34,8 @@ export class MyInfo extends React.Component {
                         <div className="small-12 medium-7 large-8 cell">
                             <div className="">
                                 <h3>little bit about myself</h3>
-                                <p>My name is Chenyao Yang, a Full-Stack developer. I obtained my bachelor's degree in computer science with a minor in combinatorics and optimization from the University of Waterloo in October 2017.</p>
-                                <p>I am an enthusiastic programmer who always seek for the best algorithm and efficient structure. When I am free, I like playing basketball and discovering gourmet.</p>
+                                <p>My name is Chenyao Yang, a Full-Stack developer. I obtained my master degree in engineering management from the City University of Hong Kong in August 2024 and bachelor's degree in Computer Science with a minor in Combinatorics and Optimization from the University of Waterloo in October 2017.</p>
+                                <p>I am an enthusiastic programmer who always seek for the best algorithm and efficient structure. I also experienced and learned how to work and manage project efficiently. During free time, I like playing basketball, ultimate frisbee, muay thai and discovering gourmet.</p>
                             </div>
 
                         </div>
