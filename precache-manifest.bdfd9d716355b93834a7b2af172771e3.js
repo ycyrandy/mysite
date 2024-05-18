@@ -4,8 +4,8 @@ self.__precacheManifest = [
     "url": "/static/media/selfie.e96c71db.jpg"
   },
   {
-    "revision": "87c538e7d0367e176cb7",
-    "url": "/static/css/main.54c89833.chunk.css"
+    "revision": "3584a0d20693110028fb",
+    "url": "/static/css/main.cf6f3148.chunk.css"
   },
   {
     "revision": "f6abd8dd066a48a90378",
@@ -16,12 +16,12 @@ self.__precacheManifest = [
     "url": "/static/js/runtime~main.229c360f.js"
   },
   {
-    "revision": "3ae501fc4e74be81f4c72473a3cf1ab4",
-    "url": "/static/media/resume.3ae501fc.pdf"
+    "revision": "32d3649e74046aef76f3a728ed4e391e",
+    "url": "/static/media/resume.32d3649e.pdf"
   },
   {
-    "revision": "87c538e7d0367e176cb7",
-    "url": "/static/js/main.87c538e7.chunk.js"
+    "revision": "3584a0d20693110028fb",
+    "url": "/static/js/main.3584a0d2.chunk.js"
   },
   {
     "revision": "b7e9c6c86b51498f3fabac8a7c9d0002",
@@ -40,7 +40,7 @@ self.__precacheManifest = [
     "url": "/static/media/linkedin-in-brands.40789519.svg"
   },
   {
-    "revision": "37b85b2140e426631bf87970b9047651",
+    "revision": "31dc6fa6c53b37f2e9546974e3cb7200",
     "url": "/index.html"
   }
 ];
